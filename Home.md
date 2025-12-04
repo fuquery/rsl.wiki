@@ -1,1 +1,1 @@
-bar
+Welcome to the util wiki!
